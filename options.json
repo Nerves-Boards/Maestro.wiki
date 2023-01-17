@@ -8,8 +8,7 @@
     "exclude": [],
     "order": [
       "Home.md",
-      "1---Maestro-Physical-Requirements.md",
-      "RF-Requirements.md"
+      "Maestro-Physical-Requirements.md"
     ]
   },
   "separator": "_",
