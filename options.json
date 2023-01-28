@@ -8,7 +8,12 @@
     "exclude": [],
     "order": [
       "Home.md",
-      "Maestro-Physical-Requirements.md"
+      "Maestro-Physical-Requirements.md",
+      "Maestro-Physical-Requirements_Power-Requirements.md",
+      "Maestro-Physical-Requirements_Processor.md",
+      "Maestro-Physical-Requirements_RF-Requirements.md",
+      "Maestro-Physical-Requirements_Sensors.md",
+      "Maestro-Physical-Requirements_Peripheral-Connection.md"
     ]
   },
   "separator": "_",
