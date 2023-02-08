@@ -1,5 +1,12 @@
 <div>
-<a href="https://github.com/Nerves-Boards" style="text-align: center">
+.aligncenter {
+    clear: both;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    text-align:center;
+}
+<a href="https://github.com/Nerves-Boards" class=aligncenter>
 <img src="https://i.imgur.com/9C8kCKg.png" align="center" width="30%" height="30%"> </a>
 </div>
 
