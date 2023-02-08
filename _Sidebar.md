@@ -1,10 +1,9 @@
 
 <div id="logo">
- <a href="https://github.com/Nerves-Boards" id="logo">
+<a href="https://github.com/Nerves-Boards" id="logo">
 <p align="center" id="logo">
   <img width="50%" src="https://i.imgur.com/9C8kCKg.png" class="aligncenter">
 </p>
-
 </a>
 </div>  
 
