@@ -2,24 +2,12 @@
   "menu": {
     "item": "{{#levelRepeat}}  {{/levelRepeat}}* [{{{title}}}]({{{link}}})\n",
     "category": "{{#levelRepeat}}  {{/levelRepeat}}* {{#link}}[{{{title}}}]({{{link}}}){{/link}}{{^link}}{{{title}}}{{/link}}\n{{{subitems}}}",
-    "category-1": "[Imgur](https://i.imgur.com/9C8kCKg.png)\n\n{{{subitems}}}\n"
+    "category-1": "[![Imgur](https://i.imgur.com/9C8kCKg.png)](https://github.com/Nerves-Boards)\n\n{{{subitems}}}\n"
   },
   "rules": {
     "exclude": [],
     "order": [
-      "Home.md",
-      "Home_Requirements-Template.md",
-      "Maestro-Physical-Requirements.md",
-      "Maestro-Physical-Requirements_Architecture.md",
-      "Maestro-Physical-Requirements_RF.md",
-      "Maestro-Physical-Requirements_RF_WiFi.md",
-      "Maestro-Physical-Requirements_RF_Bluetooth.md",
-      "Maestro-Physical-Requirements_Input-and-Output.md",
-      "Maestro-Physical-Requirements_PCB-Design.md",
-      "Maestro-Physical-Requirements_Peripheral-Connection.md",
-      "Maestro-Physical-Requirements_Power-Requirements.md",
-      "Maestro-Physical-Requirements_Sensors.md",
-      "Maestro-Physical-Requirements_Security.md"
+      "Home.md"
     ]
   },
   "separator": "_",
