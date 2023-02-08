@@ -1,4 +1,4 @@
-[<p align="center">
+[!<p align="center">
     <img src="https://i.imgur.com/9C8kCKg.png" width="30%" height="30%" />
 </p>](https://github.com/Nerves-Boards)
 
