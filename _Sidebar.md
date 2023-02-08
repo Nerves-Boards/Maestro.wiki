@@ -1,11 +1,13 @@
 
+<div id="logo">
+ <a href="https://github.com/Nerves-Boards" id="logo"></a>
+</div>  
+
 <p align="center" id="logo">
   <img width="50%" src="https://i.imgur.com/9C8kCKg.png" class="aligncenter">
 </p>
 
-<div id="header">
- <a href="https://github.com/Nerves-Boards" id="logo"></a>
-</div>  
+
 
   * [Home](./Home)
     * [Requirements Template](./Home_Requirements-Template)
