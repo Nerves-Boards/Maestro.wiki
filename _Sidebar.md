@@ -1,6 +1,6 @@
-[!<p align="center">
-    <img src="https://i.imgur.com/9C8kCKg.png" width="30%" height="30%" />
-</p>](https://github.com/Nerves-Boards)
+<p align="center">
+    <[img](https://github.com/Nerves-Boards) src="https://i.imgur.com/9C8kCKg.png" width="30%" height="30%" />
+</p>
 
   * [Home](./Home)
     * [Requirements Template](./Home_Requirements-Template)
