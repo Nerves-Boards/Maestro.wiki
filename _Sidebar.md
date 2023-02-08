@@ -1,4 +1,4 @@
-<div style="width:100%;text-align:center;">
+<div style="width:50%;text-align:center;">
 <a href="https://github.com/Nerves-Boards"> <img src="https://i.imgur.com/9C8kCKg.png" align="center"> </a>
 </div>
 
