@@ -1,6 +1,6 @@
 
-<p align="center">
-  <img width="460" height="300" src="https://i.imgur.com/9C8kCKg.png" href="https://github.com/Nerves-Boards" class="aligncenter">
+<p align="center" href="https://github.com/Nerves-Boards">
+  <img width="50%" src="https://i.imgur.com/9C8kCKg.png" class="aligncenter">
 </p>
 
 
