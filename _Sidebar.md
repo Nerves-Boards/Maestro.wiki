@@ -1,13 +1,8 @@
 
-.aligncenter {
-    clear: both;
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
-    text-align:center;
-}
-<a href="https://github.com/Nerves-Boards" class="aligncenter">
-<img src="https://i.imgur.com/9C8kCKg.png" class="aligncenter" width="30%"> </a>
+<p align="center">
+  <img width="460" height="300" src="https://i.imgur.com/9C8kCKg.png" href="https://github.com/Nerves-Boards" class="aligncenter">
+</p>
+
 
 
   * [Home](./Home)
