@@ -1,4 +1,4 @@
-<div>
+
 .aligncenter {
     clear: both;
     display: block;
@@ -8,7 +8,7 @@
 }
 <a href="https://github.com/Nerves-Boards" class="aligncenter">
 <img src="https://i.imgur.com/9C8kCKg.png" class="aligncenter" width="30%"> </a>
-</div>
+
 
   * [Home](./Home)
     * [Requirements Template](./Home_Requirements-Template)
