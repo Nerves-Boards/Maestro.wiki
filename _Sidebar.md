@@ -1,5 +1,5 @@
 <p align="center">
-    <[<img src="https://i.imgur.com/9C8kCKg.png" width="30%" height="30%" />](https://github.com/Nerves-Boards)>
+    <img src="https://i.imgur.com/9C8kCKg.png" width="30%" height="30%" />
 </p>
 
   * [Home](./Home)
