@@ -10,6 +10,8 @@
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
-**5 - Designs, Resources, and Research**
+**5 - Design Decisions**
 
-**6 - Out of Scope**
+**6 - Resources, and Research**
+
+**7 - Out of Scope**
