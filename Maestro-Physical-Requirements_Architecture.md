@@ -12,4 +12,8 @@
 
 **5 - Designs, Resources, and Research**
 
+Processor: NXP i.mx8
+![image](https://user-images.githubusercontent.com/3486896/218855511-e281c268-ce9d-4936-88f3-a2e826649362.png)
+https://www.nxp.com/products/processors-and-microcontrollers/arm-processors/i-mx-applications-processors/i-mx-8-applications-processors/i-mx-8m-nano-family-arm-cortex-a53-cortex-m7:i.MX8MNANO
+
 **6 - Out of Scope**
