@@ -7,7 +7,25 @@
   "rules": {
     "exclude": [],
     "order": [
-      "Home.md"
+      "Home.md",
+      "Home_Requirements-Template.md",
+      "Home_Comparison-to-Alternatives.md",
+      "Maestro-Manufacturing-Requirements.md",
+      "Maestro-Manufacturing-Requirements_Regulatory-Compliance-and-Certifications.md",
+      "Maestro-Manufacturing-Requirements_Testing-and-Validation.md",
+      "Maestro-Physical-Requirements.md",
+      "Maestro-Physical-Requirements_User-Experience.md",
+      "Maestro-Physical-Requirements_Sensors.md",
+      "Maestro-Physical-Requirements_Security.md",
+      "Maestro-Physical-Requirements_RF.md",
+      "Maestro-Physical-Requirements_RF_WiFi.md",
+      "Maestro-Physical-Requirements_RF_Bluetooth.md",
+      "Maestro-Physical-Requirements_Power-Requirements.md",
+      "Maestro-Physical-Requirements_Peripheral-Connection.md",
+      "Maestro-Physical-Requirements_PCB-Design.md",
+      "Maestro-Physical-Requirements_PCB-Design_Labeling.md",
+      "Maestro-Physical-Requirements_Input-and-Output.md",
+      "Maestro-Physical-Requirements_Architecture.md"
     ]
   },
   "separator": "_",
