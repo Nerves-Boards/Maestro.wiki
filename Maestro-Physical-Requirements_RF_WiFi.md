@@ -11,6 +11,8 @@
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Content Cell  | Content Cell  | Excellent Wifi can be achieved regardless of product form factor.  | Content Cell  | Content Cell  | Onboard antenna, as well as alternative co-ax for external antenna  |
 
-**5 - Designs, Resources, and Research**
+**5 - Design Decisions**
 
-**6 - Out of Scope**
+**6 - Resources, and Research**
+
+**7 - Out of Scope**
