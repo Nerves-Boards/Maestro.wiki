@@ -1,7 +1,38 @@
 **1 - Description**
 
+The purpose of this product is to enable wireless connectivity to an IoT device using Wi-Fi technology. The device will be designed to seamlessly connect to a Wi-Fi network and provide users with the ability to remotely control or monitor the device using a mobile device or computer.
+
+Functional Requirements:
+
+1. Wi-Fi Connectivity: The device shall support IEEE 802.11 Wi-Fi standards to connect to Wi-Fi networks in 2.4 GHz and 5 GHz frequency bands.
+
+2. Wi-Fi Configuration: The device shall support easy Wi-Fi configuration using a mobile app or web interface to enable users to set up and connect the device to their Wi-Fi network.
+
+3. Data Transmission: The device shall be capable of transmitting and receiving data over Wi-Fi to enable remote control and monitoring of the device.
+
+4. Security: The device shall support industry-standard security protocols such as WPA2, WPA3, and AES encryption to ensure secure Wi-Fi connectivity.
+
+5. Firmware Updates: The device shall support over-the-air firmware updates to ensure that the device software is always up to date and secure.
+
+Performance Requirements:
+
+1. Wi-Fi Range: The device shall support a Wi-Fi range of at least 30 meters in indoor environments.
+
+2. Data Transfer Rate: The device shall support a data transfer rate of at least 20 Mbps to enable fast and reliable data transmission.
+
+3. Power Consumption: The device shall be designed to minimize power consumption during Wi-Fi transmission to ensure optimal battery life.
+
+Environmental Requirements:
+
+1. Operating Temperature: The device shall operate within a temperature range of -10°C to 50°C to ensure optimal performance and reliability.
+
+2. Operating Humidity: The device shall operate within a relative humidity range of 10% to 90% to ensure optimal performance and reliability.
+
+3. Environmental Certifications: The device shall comply with relevant environmental certifications such as RoHS and WEEE to ensure safe and environmentally friendly operation.
+
+
 **2 - Goals**
-- Ensure any project 
+This IoT device with Wi-Fi connectivity shall enable users to remotely control and monitor the device using a mobile device or computer, while ensuring fast and reliable data transmission, industry-standard security, and optimal power consumption. The device shall comply with relevant environmental certifications and operate within a wide range of environmental conditions.
 
 **3 - Definitions**
 
