@@ -1,4 +1,5 @@
 This document will outline the Maestro RF requirements
+
 **1 - Description**
 
 RF stands for Radio Frequency, and in the context of an IoT (Internet of Things) product, it refers to the wireless communication technology that enables the device to communicate with other devices or networks over radio waves.
