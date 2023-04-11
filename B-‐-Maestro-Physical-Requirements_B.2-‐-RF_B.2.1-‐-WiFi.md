@@ -1,6 +1,6 @@
 **1 - Description**
 
-The purpose of this product is to enable wireless connectivity to an IoT device using Wi-Fi technology. The device will be designed to seamlessly connect to a Wi-Fi network and provide users with the ability to remotely control or monitor the device using a mobile device or computer.
+The purpose of this feature is to enable wireless connectivity to an IoT device using Wi-Fi technology. The device will be designed to seamlessly connect to a Wi-Fi network and provide users with the ability to remotely control or monitor the device using a mobile device or computer.
 
 Functional Requirements:
 
