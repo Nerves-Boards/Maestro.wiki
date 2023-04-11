@@ -10,7 +10,7 @@ Functional Requirements:
 
 3. Analog and Digital Outputs: The device shall support both analog and digital outputs to enable the device to control actuators and other output devices.
 
-4. Communication Interfaces: The device shall support communication interfaces such as Ethernet, Wi-Fi, Bluetooth, and Zigbee to enable connectivity and communication with other devices and networks.
+4. Communication Interfaces: The device shall support communication interfaces such as USB, Ethernet, Wi-Fi, Bluetooth, and Zigbee to enable connectivity and communication with other devices and networks.
 
 Performance Requirements:
 
