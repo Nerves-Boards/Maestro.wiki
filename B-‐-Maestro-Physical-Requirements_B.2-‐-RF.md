@@ -5,13 +5,13 @@ RF stands for Radio Frequency, and in the context of an IoT (Internet of Things)
 
 RF is a crucial technology for many IoT products, as it allows them to transmit and receive data without the need for wired connections. The RF technology used in an IoT product can vary depending on the specific application and requirements. Some of the commonly used RF technologies in IoT products include:
 
-Wi-Fi: This is a wireless networking technology that uses radio waves to provide high-speed internet access to IoT devices.
+1. Wi-Fi: This is a wireless networking technology that uses radio waves to provide high-speed internet access to IoT devices.
 
-Bluetooth: This is a short-range wireless communication technology that is commonly used in IoT devices such as smart home devices, wearables, and medical devices.
+2. Bluetooth: This is a short-range wireless communication technology that is commonly used in IoT devices such as smart home devices, wearables, and medical devices.
 
-Zigbee: This is a low-power, wireless mesh networking technology that is commonly used in IoT devices such as smart lighting, home automation, and industrial automation.
+3. Zigbee: This is a low-power, wireless mesh networking technology that is commonly used in IoT devices such as smart lighting, home automation, and industrial automation.
 
-Cellular: This is a wireless communication technology that uses cellular networks to provide IoT devices with internet connectivity. It is commonly used in IoT devices such as smart vehicles, smart meters, and asset tracking systems.
+4. Cellular: This is a wireless communication technology that uses cellular networks to provide IoT devices with internet connectivity. It is commonly used in IoT devices such as smart vehicles, smart meters, and asset tracking systems.
 
 The RF technology used in an IoT product must be chosen carefully based on the specific requirements of the application, including factors such as range, power consumption, data rate, and security. The design and implementation of the RF technology in an IoT product must also consider factors such as interference, regulatory compliance, and certification requirements.
 
