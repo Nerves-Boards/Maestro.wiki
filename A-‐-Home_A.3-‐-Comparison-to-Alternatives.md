@@ -15,3 +15,34 @@ Arduino: Arduino is a microcontroller platform that is used primarily for progra
 NVIDIA Jetson Nano: The NVIDIA Jetson Nano is a single-board computer that is designed specifically for AI and machine learning applications. It is more powerful than the Raspberry Pi, with a quad-core ARM Cortex-A57 CPU and a 128-core NVIDIA Maxwell GPU. The Jetson Nano also has 4 GB of RAM and supports a wide range of AI frameworks, including TensorFlow, PyTorch, and Caffe.
 
 In general, the Raspberry Pi is a versatile and affordable single-board computer that is suitable for a wide range of applications, from hobby projects to industrial automation. Its competitors offer different strengths and weaknesses, depending on the specific use case. For example, the BeagleBoard is a good choice for embedded systems and real-time applications, while the NVIDIA Jetson Nano is ideal for AI and machine learning. Ultimately, the choice of which board to use depends on the specific requirements of the project and the developer's expertise.
+
+**Definitions**
+Raspberry Pi: A low-cost, credit-card sized computer that is popular due to its versatility and large community of developers.
+
+BeagleBoard: A single-board computer that is similar to the Raspberry Pi in terms of its form factor and price. It runs on a Texas Instruments OMAP processor and supports a wide range of operating systems, including Linux, Android, and Windows 10 IoT Core.
+
+Arduino: A microcontroller platform that is used primarily for programming and prototyping electronic projects. It is much cheaper and easier to use than full-fledged computers like the Raspberry Pi or the BeagleBoard.
+
+NVIDIA Jetson Nano: A single-board computer that is designed specifically for AI and machine learning applications. It is more powerful than the Raspberry Pi, with a quad-core ARM Cortex-A57 CPU and a 128-core NVIDIA Maxwell GPU. The Jetson Nano also has 4 GB of RAM and supports a wide range of AI frameworks, including TensorFlow, PyTorch, and Caffe.
+
+AI: Artificial Intelligence, the ability of machines to perform tasks that would normally require human intelligence, such as visual perception, speech recognition, decision-making, and language translation.
+
+GPU: Graphics Processing Unit, a specialized electronic circuit designed to rapidly manipulate and alter memory to accelerate the creation of images in a frame buffer intended for output to a display.
+
+RAM: Random Access Memory, a form of computer memory that can be read and written to in any order, allowing quick access to stored data.
+
+C++: A high-level programming language used to create software applications, games, and operating systems.
+
+Operating System: A software program that manages computer hardware and software resources and provides common services for computer programs.
+
+Linux: A family of open-source Unix-like operating systems based on the Linux kernel, which is a low-level system software that manages the computer hardware and provides basic services for other software.
+
+Android: A mobile operating system based on the Linux kernel, designed primarily for touchscreen mobile devices such as smartphones and tablets.
+
+Windows 10 IoT Core: A version of Windows 10 that is optimized for small and embedded systems, and designed for use in devices like smart home hubs, medical equipment, and industrial automation systems.
+
+TensorFlow: An open-source software library for dataflow and differentiable programming across a range of tasks, such as machine learning, deep learning, and neural networks.
+
+PyTorch: An open-source machine learning library based on the Torch library, used for developing applications such as computer vision and natural language processing.
+
+Caffe: An open-source deep learning framework that is designed for speed, modularity, and extensibility.
