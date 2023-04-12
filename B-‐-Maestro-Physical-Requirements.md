@@ -18,7 +18,7 @@ By following these best practices, a product team can ensure that the physical p
 
 **Definitions**
 
-1, Physical product requirements: specifications, features, and functionalities that a physical product must meet to satisfy customer needs and expectations.
+1. Physical product requirements: specifications, features, and functionalities that a physical product must meet to satisfy customer needs and expectations.
 
 2. Product managers: individuals responsible for guiding the development and marketing of a product.
 
