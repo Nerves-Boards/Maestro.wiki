@@ -80,7 +80,11 @@ R026 | The Maestro board must provide built-in diagnostic and monitoring tools t
 R027 | The Maestro board must be designed to support seamless integration with popular IoT development platforms and frameworks, encouraging rapid prototyping and deployment of IoT projects.
 R028 | The Maestro board must be economically priced to make it accessible to a wide range of users, including hobbyists, researchers, and industrial developers.
 R029 | The Maestro board must be designed with an eye toward future-proofing, ensuring that it remains a relevant and effective solution for IoT applications as the industry continues to evolve.
-
+R030 | The Maestro board must be designed as an open source hardware platform, encouraging collaboration, innovation, and accessibility for IoT development.
+R031 | The Maestro board must provide comprehensive documentation, schematics, and design files to enable developers to easily understand, modify, and contribute to the hardware design.
+R032 | The Maestro board must have an active community-driven development process, with an inclusive approach to incorporating user feedback, suggestions, and contributions.
+R033 | The Maestro board must provide a platform for developers to focus on creating innovative software and services while leveraging existing hardware designs.
+R034 | The Maestro board must support a wide range of open source software frameworks and libraries, promoting compatibility with various IoT applications and services.
 
 **5 - Design Decisions**
 Processor: NXP i.mx8
