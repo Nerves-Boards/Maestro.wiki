@@ -22,8 +22,6 @@
       * [B.5.1 ‐ Labeling](./B-‐-Maestro-Physical-Requirements_B.5-‐-PCB-Design_B.5.1-‐-Labeling)
       * [B.5.2 ‐ Geometry](./B-‐-Maestro-Physical-Requirements_B.5-‐-PCB-Design_B.5.2-‐-Geometry)
     * [B.6 ‐ Security](./B-‐-Maestro-Physical-Requirements_B.6-‐-Security)
-  * B   Maestro Physical Requirements
-    * [B.3   Power Requirements](./B---Maestro-Physical-Requirements_B.3---Power-Requirements)
   * [C ‐ Maestro Manufacturing Requirements](./C-‐-Maestro-Manufacturing-Requirements)
     * [C.1 ‐ Regulatory Compliance and Certifications](./C-‐-Maestro-Manufacturing-Requirements_C.1-‐-Regulatory-Compliance-and-Certifications)
     * [C.2 ‐ Flashing](./C-‐-Maestro-Manufacturing-Requirements_C.2-‐-Flashing)
