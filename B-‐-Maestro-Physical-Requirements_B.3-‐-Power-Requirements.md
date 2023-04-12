@@ -36,6 +36,34 @@ Maestro shall enable reliable and flexible power input, with intelligent power m
  
 **3 - Definitions**
 
+1. Motherboard: The main circuit board in a computer or IoT device that connects all components and peripherals.
+
+2. IoT: Internet of Things; a system of interconnected devices that can exchange data and interact with each other without human intervention.
+
+3. Charge time: The amount of time it takes for a battery to reach a full charge.
+
+4. Battery life: The amount of time a battery can power a device before it needs to be recharged or replaced.
+
+5. Power input: The source of energy used to power a device, such as standard power outlets, batteries, solar panels, or other suitable sources.
+
+6. Power management: The process of managing power usage in a device to optimize power consumption and extend battery life, including features such as automatic power off/on and power-saving modes.
+
+7. Power backup: A backup power system, such as a battery or capacitor, that ensures a device can continue to function during power outages or disruptions.
+
+8. Power monitoring: The process of measuring power input levels in a device, including current and voltage sensing, to optimize power consumption.
+
+9. Power consumption: The amount of power used by a device during idle and active modes, designed to minimize power consumption levels that are optimal for the device's intended use case.
+
+10. Power input range: The range of power input levels that a device can support, including varying voltage and current levels, to enable flexible deployment and operation.
+
+11. Operating temperature: The temperature range within which a device can operate optimally and reliably.
+
+12. Operating humidity: The relative humidity range within which a device can operate optimally and reliably.
+
+13. RoHS: Restriction of Hazardous Substances; a regulation that limits the use of certain hazardous substances in electrical and electronic equipment.
+
+14. WEEE: Waste Electrical and Electronic Equipment; a directive that regulates the disposal and recycling of electrical and electronic equipment to minimize their environmental impact.
+
 **4 - Requirements**
 
 | **Requirement #**  | **Title** | **Story** | **Priority** | **Fit Criteria** | **Notes** |
