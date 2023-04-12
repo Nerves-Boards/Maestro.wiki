@@ -24,9 +24,9 @@ Architecture requirements and considerations for an IoT product refer to the tec
 
 7. Power management: IoT products may run on batteries or other power sources, and the architecture must be designed to optimize power management to maximize battery life.
 
-By carefully considering these architecture requirements and considerations, IoT product designers and engineers can develop a robust and reliable technical infrastructure to support the product's functions and capabilities.
-
 **2 - Goals**
+
+By carefully considering these architecture requirements and considerations, IoT product designers and engineers can develop a robust and reliable technical infrastructure to support the product's functions and capabilities.
 
 **3 - Definitions**
 
