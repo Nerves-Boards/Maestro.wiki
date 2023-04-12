@@ -16,7 +16,7 @@ NVIDIA Jetson Nano: The NVIDIA Jetson Nano is a single-board computer that is de
 
 In general, the Raspberry Pi is a versatile and affordable single-board computer that is suitable for a wide range of applications, from hobby projects to industrial automation. Its competitors offer different strengths and weaknesses, depending on the specific use case. For example, the BeagleBoard is a good choice for embedded systems and real-time applications, while the NVIDIA Jetson Nano is ideal for AI and machine learning. Ultimately, the choice of which board to use depends on the specific requirements of the project and the developer's expertise.
 
-## **Definitions**
+# **Definitions**
 
 1. Raspberry Pi: A low-cost, credit-card sized computer that is popular due to its versatility and large community of developers.
 
