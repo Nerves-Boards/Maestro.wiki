@@ -36,6 +36,34 @@ This IoT device with Wi-Fi connectivity shall enable users to remotely control a
 
 **3 - Definitions**
 
+1. IEEE: Institute of Electrical and Electronics Engineers, an organization that develops technical standards for various industries, including Wi-Fi technology.
+
+2. Wi-Fi: A wireless networking technology that allows devices to connect to the internet and each other without using cables or wires.
+
+3. 2.4 GHz and 5 GHz: The frequency bands used by Wi-Fi technology to transmit data wirelessly.
+
+4. Mobile app: A software application designed to run on mobile devices such as smartphones and tablets.
+
+5. Web interface: A graphical user interface that allows users to interact with a web-based application or system through a web browser.
+
+6. Data transmission: The process of transmitting data from one device to another over a network or the internet.
+
+7. WPA2 and WPA3: Wi-Fi Protected Access II and III, two security protocols used to encrypt and secure Wi-Fi networks.
+
+8. AES: Advanced Encryption Standard, a symmetric encryption algorithm used to secure data transmission over Wi-Fi networks.
+
+9. Firmware: Software that is embedded in hardware devices and controls their basic functions.
+
+10. Over-the-air updates: A method of updating the software on a device wirelessly, without the need for physical connection.
+
+11. Data transfer rate: The speed at which data is transmitted over a network or the internet, measured in megabits per second (Mbps).
+
+12. Power consumption: The amount of electrical power used by a device during operation, measured in watts (W) or milliwatts (mW).
+
+13. RoHS: Restriction of Hazardous Substances, a European Union directive that restricts the use of certain hazardous materials in electrical and electronic equipment.
+
+14. WEEE: Waste Electrical and Electronic Equipment, a European Union directive that regulates the disposal of electronic waste to reduce its environmental impact.
+
 **4 - Requirements**
 
 | **Requirement #**  | **Title** | **Story** | **Priority** | **Fit Criteria** | **Notes** |
