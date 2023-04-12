@@ -50,6 +50,42 @@ By carefully considering these architecture requirements and considerations, IoT
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
+Processing power: The IoT motherboard should have a high-performance processor capable of handling complex algorithms and data processing. It should have multiple cores and a clock speed of at least 2.5 GHz.
+
+Memory: The motherboard should have at least 8GB of RAM to handle large amounts of data and run multiple applications simultaneously.
+
+Connectivity: The motherboard should have built-in Wi-Fi and Bluetooth connectivity to enable wireless communication with other devices. It should also have Ethernet ports for wired connections.
+
+Security: The IoT motherboard should have advanced security features such as encryption and secure boot to prevent unauthorized access and ensure data privacy.
+
+Storage: The motherboard should have at least 32GB of onboard storage for data logging and caching. It should also support additional storage options such as SSD or microSD cards.
+
+Power efficiency: The motherboard should be designed to minimize power consumption, especially in low-power IoT devices. It should have support for sleep modes and other power-saving features.
+
+Expandability: The motherboard should have expansion slots and headers to support additional hardware such as sensors and actuators. It should also have support for various communication protocols such as I2C, SPI, and UART.
+
+Compatibility: The motherboard should be compatible with popular IoT platforms such as Raspberry Pi and Arduino. It should also support popular programming languages such as Python and C++.
+
+Durability: The IoT motherboard should be designed to withstand harsh environmental conditions such as high temperatures and humidity. It should also have protection against electrical surges and other hazards.
+
+Cost: The IoT motherboard should be priced competitively, making it accessible to hobbyists and professionals alike. It should also offer good value for money, with a balance between performance and features.
+
+Flexibility: The IoT motherboard should be designed to support a wide range of IoT applications, from simple sensors to complex machines. It should be modular and customizable, allowing developers to add or remove features as needed.
+
+Size and form factor: The motherboard should be designed to fit into a variety of form factors and sizes, from small sensors to large industrial machines. It should also be compatible with a variety of enclosures and mounting options.
+
+Open-source: The motherboard should be based on open-source hardware and software platforms, allowing developers to customize and modify the design as needed. It should also have an active community of developers and contributors.
+
+Documentation: The motherboard should have comprehensive documentation, including schematics, PCB layouts, and software libraries. It should also have detailed instructions on how to use and configure the board.
+
+Interoperability: The motherboard should be designed to work with a variety of sensors, actuators, and other peripherals. It should also be compatible with a variety of IoT platforms and cloud services.
+
+Ease of use: The motherboard should be designed to be easy to use, with plug-and-play functionality and intuitive software interfaces. It should also have a user-friendly development environment and debugging tools.
+
+Compliance: The motherboard should comply with relevant industry standards and regulations, such as FCC and CE certification. It should also be designed with safety and reliability in mind.
+
+Support: The motherboard should have a dedicated support team and community forums where developers can ask questions and get help. It should also have regular firmware updates and bug fixes.
+
 **5 - Design Decisions**
 Processor: NXP i.mx8
 ![image](https://user-images.githubusercontent.com/3486896/218855511-e281c268-ce9d-4936-88f3-a2e826649362.png)
