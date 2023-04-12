@@ -1,6 +1,26 @@
 **1 - Description**
-could be sound or lighting
+
+When designing an IoT product motherboard that incorporates physical indicators, there are several requirements and considerations to keep in mind:
+
+1. Indicator types: The IoT product motherboard should be designed to support the appropriate indicator types for the device's intended use. This may include LEDs, LCD displays, or other indicator types.
+
+2. Indicator placement: The placement of the indicators on the IoT product motherboard should be carefully considered to ensure easy visibility and optimal performance. For example, LEDs should be placed in easily visible areas, and LCD displays should be placed in areas where they can be easily read.
+
+3. Interface: The IoT product motherboard should be designed to support the appropriate interface for the indicator type. This may include GPIO pins or other interfaces.
+
+4. Power requirements: The IoT product motherboard should be designed to provide the appropriate power supply to the indicators, ensuring that they have sufficient power to operate effectively.
+
+5. Control: The IoT product motherboard should be designed to control the indicators effectively. This may involve implementing drivers or other software to ensure that the indicators are controlled accurately and reliably.
+
+6. User experience: The indicators should be designed to provide a positive user experience. This may involve designing the indicators to be intuitive and easy to understand, and providing appropriate feedback to the user.
+
+7. Safety: The indicators should be designed to ensure user safety. This may involve implementing appropriate safety features, such as overload protection or short-circuit protection.
+
+8. Durability: The indicators should be designed to be durable and reliable, able to withstand repeated use over time.
+
 **2 - Goals**
+
+Designing an IoT product motherboard that incorporates physical indicators (such as Maestro) requires careful consideration of the indicator types, placement, interface, power requirements, control, user experience, safety, and durability. By addressing these requirements and considerations, designers can ensure that their IoT product provides a positive user experience, while being reliable and efficient in controlling physical indicators.
 
 **3 - Definitions**
 
