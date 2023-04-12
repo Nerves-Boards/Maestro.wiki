@@ -9,3 +9,25 @@ Moreover, open source hardware promotes transparency, collaboration, and innovat
 Open source hardware is not only a more efficient way to develop IoT devices; it's also a more ethical one. By sharing designs and encouraging collaboration, open source hardware promotes a more sustainable and inclusive approach to hardware development. It enables everyone to have access to the tools and resources they need to innovate, regardless of their financial resources or technical expertise.
 
 Open source hardware is the future of the IoT industry, and it represents a revolution in the way we think about hardware development. It promotes collaboration, innovation, and accessibility, and it has the potential to transform the way we create and use technology. Join the open source hardware movement today and help shape the future of the IoT industry!
+
+# **Definitions**
+
+1. Maestro project: A project that aims to create a universal, open-source IoT circuit board that can be used for any product or application imaginable, and which integrates seamlessly with a wide range of sensors, devices, and cloud services.
+
+2. Open source hardware: Hardware whose design is available to the public, allowing anyone to view, modify, and share the design. This promotes collaboration, innovation, and accessibility, and enables a more sustainable and inclusive approach to hardware development.
+
+3. Internet of Things (IoT): The network of physical devices, vehicles, home appliances, and other items that are connected to the internet, enabling them to collect and exchange data.
+
+4. Collaboration: The act of working together with others towards a common goal, often involving sharing of knowledge, expertise, and resources.
+
+5. Community-driven approach: An approach to development that involves a community of individuals who work collaboratively on a project, often driven by a shared passion or interest.
+
+6. Innovation: The process of introducing new ideas, methods, or products that result in significant improvements or changes to existing processes or products.
+
+7. Transparency: The quality of being open and honest, often involving sharing information or making processes visible to others.
+
+8. Ethics: A set of moral principles that guide behavior and decision-making, often involving considerations of right and wrong, fairness, and social responsibility.
+
+9. Sustainable development: Development that meets the needs of the present without compromising the ability of future generations to meet their own needs, often involving a balance of economic, social, and environmental factors.
+
+10. Inclusivity: The quality of including a diverse range of individuals or groups, often involving measures to ensure accessibility and equity for all.
