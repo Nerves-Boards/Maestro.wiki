@@ -72,7 +72,6 @@ R018 | The Maestro board must be able to adapt its power consumption based on de
 R019 | The Maestro board must enable seamless integration with other IoT devices and platforms, fostering a diverse and inclusive IoT ecosystem.
 R020 | The Maestro board must support the implementation of advanced data analysis and decision-making capabilities in IoT applications, leveraging machine learning and AI algorithms.
 R021 | The Maestro board must be designed with user-friendly documentation and resources to facilitate easy setup and integration for developers and users.
--- | --
 R022 | The Maestro board must support firmware and software updates to ensure compatibility with evolving IoT standards and technologies.
 R023 | The Maestro board must be manufactured using environmentally friendly materials and processes to minimize its ecological footprint.
 R024 | The Maestro board must be designed with adequate safeguards against cyber threats, ensuring its resilience in the face of potential security breaches.
@@ -80,8 +79,7 @@ R025 | The Maestro board must be easily configurable to support various applicat
 R026 | The Maestro board must provide built-in diagnostic and monitoring tools to simplify troubleshooting and maintenance tasks for developers and users.
 R027 | The Maestro board must be designed to support seamless integration with popular IoT development platforms and frameworks, encouraging rapid prototyping and deployment of IoT projects.
 R028 | The Maestro board must be economically priced to make it accessible to a wide range of users, including hobbyists, researchers, and industrial developers.
-R029 | The Maestro board must offer a comprehensive warranty and support plan to provide users with peace of mind and prompt assistance when needed.
-R030 | The Maestro board must be designed with an eye toward future-proofing, ensuring that it remains a relevant and effective solution for IoT applications as the industry continues to evolve.
+R029 | The Maestro board must be designed with an eye toward future-proofing, ensuring that it remains a relevant and effective solution for IoT applications as the industry continues to evolve.
 
 
 **5 - Design Decisions**
