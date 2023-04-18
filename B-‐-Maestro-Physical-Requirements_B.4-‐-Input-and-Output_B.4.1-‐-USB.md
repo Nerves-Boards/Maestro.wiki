@@ -26,6 +26,19 @@ These additional requirements address power constraints, data transfer efficienc
 
 # **3 - Definitions**
 
+1. IoT: Internet of Things - A network of interconnected devices, vehicles, and appliances that can communicate and exchange data with each other over the internet.
+2. USB: Universal Serial Bus - A standardized technology for connecting and transferring data between electronic devices.
+3. USB-C: A type of USB connector that is reversible and supports faster data transfer speeds and higher power delivery than earlier USB standards.
+4. USB 2.0, USB 3.0, USB 3.1: Versions of the USB standard with increasing data transfer speeds and capabilities.
+5. USB On-The-Go (OTG): A technology that allows USB devices to act as a host or a peripheral, enabling direct communication between devices without the need for a computer.
+6. USB power delivery (PD): A specification for handling higher power and allowing devices to negotiate power requirements over a USB connection.
+7. USB Implementers Forum (USB-IF): An organization that promotes the advancement and adoption of USB technology and provides certification for USB products.
+8. Overcurrent: A situation where a device draws more electrical current than it is designed to handle, potentially causing damage.
+9. Overvoltage: A situation where a device is exposed to a voltage level higher than it is designed to handle, potentially causing damage.
+10. Electrostatic discharge (ESD): A sudden flow of electricity between two electrically charged objects, which can damage electronic components.
+11. Buffering: A technique used in computing to temporarily store data in a buffer while it is being transferred between two devices, allowing for smooth and efficient data transfer.
+12. Device drivers: Software programs that allow an operating system to communicate with and control hardware devices.
+
 # **4 - Requirements**
 
 ID | Requirement | Reasoning | Priority | Design Decisions | Notes
