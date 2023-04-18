@@ -1,17 +1,17 @@
-**1 - Description**
+# **1 - Description**
 
-**2 - Goals**
+# **2 - Goals**
 
-**3 - Definitions**
+# **3 - Definitions**
 
-**4 - Requirements**
+# **4 - Requirements**
 
 | **Requirement #**  | **Title** | **Story** | **Priority** | **Fit Criteria** | **Notes** |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
-**5 - Design Decisions**
+# **5 - Design Decisions**
 
-**6 - Resources, and Research**
+# **6 - Resources, and Research**
 
-**7 - Out of Scope**
+# **7 - Out of Scope**
