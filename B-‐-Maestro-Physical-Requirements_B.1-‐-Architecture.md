@@ -1,5 +1,7 @@
 <details>
-<summary># **1 - Description**</summary>
+<summary>**1 - Description**</summary>
+
+# **1 - Description**
 
 In the context of a motherboard for an IoT (Internet of Things) product, architecture refers to the design and layout of the various hardware components that make up the motherboard. This includes the component selection and physical arrangement of the central processing unit (CPU), memory, input/output (I/O) interfaces, power supply, and other components.
 
