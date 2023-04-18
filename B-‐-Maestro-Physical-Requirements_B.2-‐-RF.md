@@ -1,6 +1,4 @@
-This document will outline the Maestro RF requirements
-
-**1 - Description**
+# **1 - Description**
 
 RF stands for Radio Frequency, and in the context of an IoT (Internet of Things) product, it refers to the wireless communication technology that enables the device to communicate with other devices or networks over radio waves.
 
@@ -14,11 +12,11 @@ RF is a crucial technology for many IoT products, as it allows them to transmit 
 
 4. Cellular: This is a wireless communication technology that uses cellular networks to provide IoT devices with internet connectivity. It is commonly used in IoT devices such as smart vehicles, smart meters, and asset tracking systems.
 
-**2 - Goals**
+# **2 - Goals**
 
 The RF technology used in an IoT product must be chosen carefully based on the specific requirements of the application, including factors such as range, power consumption, data rate, and security. The design and implementation of the RF technology in an IoT product must also consider factors such as interference, regulatory compliance, and certification requirements.
 
-**3 - Definitions**
+# **3 - Definitions**
 
 1. RF - Radio Frequency: A technology that refers to the wireless communication technology that enables the device to communicate with other devices or networks over radio waves.
 
@@ -42,14 +40,16 @@ The RF technology used in an IoT product must be chosen carefully based on the s
 
 11. Certification requirements: The requirements that a product must meet in order to receive certification from a regulatory body or industry standard organization.
 
-**4 - Requirements**
+# **4 - Requirements**
 
-| **Requirement #**  | **Title** | **Story** | **Priority** | **Fit Criteria** | **Notes** |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+ID | Requirement | Reasoning | Priority | Design Decisions | Notes
+-- | -- | -- | -- | -- | --
+R001 | -- | Supporting 2.4 GHz and sub-GHz frequency bands enables the Maestro board to communicate with a wide range of IoT devices and networks, increasing its versatility and compatibility. | -- | The Maestro board must support RF communication in the 2.4 GHz and sub-GHz frequency bands. | --
+R002 | -- | Supporting popular RF communication protocols ensures seamless interoperability between the Maestro board and various IoT devices, facilitating a diverse and inclusive IoT ecosystem. | -- | The Maestro board must support popular RF communication protocols such as Zigbee, Thread, Z-Wave, and LoRaWAN. | --
+R003 | -- | Adjustable RF transmission power allows the Maestro board to balance energy consumption and communication range, improving efficiency and adaptability in different IoT scenarios. | -- | The Maestro board must support adjustable RF transmission power for optimized energy consumption and communication range. | --
+R004 | -- | A high-performance RF transceiver ensures that the Maestro board can maintain reliable communication in noisy or challenging environments, promoting robustness in IoT applications. | -- | The Maestro board must include a high-performance RF transceiver for reliable communication in challenging environments. | --
+R005 | -- | Supporting RF communication encryption ensures data privacy and integrity during wireless communication, enhancing the security of the IoT device and its connected ecosystem. | -- | The Maestro board must support RF communication encryption for secure data transmission. | --
 
-**5 - Design Decisions**
+# **5 - Resources, and Research**
 
-**6 - Resources, and Research**
-
-**7 - Out of Scope**
+# **6 - Out of Scope**
