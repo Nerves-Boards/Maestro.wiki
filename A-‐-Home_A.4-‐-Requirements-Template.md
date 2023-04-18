@@ -6,7 +6,7 @@
 
 # **4 - Requirements**
 
-| **Requirement #**  | **Title** | **Story** | **Priority** | **Fit Criteria** | **Notes** |
+| **ID**  | **Requirement** | **Reasoning** | **Priority** | **Design Decisions** | **Notes** |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
