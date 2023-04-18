@@ -79,23 +79,23 @@ These additional requirements will ensure that the IoT device with Bluetooth con
 
 ID | Requirement | Reasoning | Priority | Design Decisions | Notes
 -- | -- | -- | -- | -- | --
-R058 |   | The device shall support Bluetooth 5.0 or higher standards to connect to Bluetooth-enabled devices such as smartphones, tablets, and computers. |   | The IoT device must support Bluetooth 5.0 or higher standards. |  
-R059 |   | The device shall support easy pairing with Bluetooth-enabled devices using a mobile app or web interface to enable users to set up and connect the device to their Bluetooth devices. |   | The IoT device must support easy Bluetooth pairing. |  
-R060 |   | The device shall be capable of transmitting and receiving data over Bluetooth to enable remote control and monitoring of the device. |   | The IoT device must support data transmission over Bluetooth. |  
-R061 |   | The device shall support industry-standard security protocols such as AES encryption to ensure secure Bluetooth connectivity. |   | The IoT device must support secure Bluetooth communication. |  
-R062 |   | The device shall support over-the-air firmware updates to ensure that the device software is always up to date and secure. |   | The IoT device must support Bluetooth firmware updates. |  
-R063 |   | The device shall support a Bluetooth range of at least 10 meters in indoor environments to ensure reliable communication with other devices. |   | The IoT device must have a sufficient Bluetooth range. |  
-R064 |   | The device shall support a data transfer rate of at least 1 Mbps for Bluetooth connections to enable fast and reliable data transmission. |   | The IoT device must support a minimum Bluetooth data transfer rate. |  
-R065 |   | The device shall be designed to minimize power consumption during Bluetooth transmission to ensure optimal battery life. |   | The IoT device must optimize power consumption for Bluetooth connections. |  
-R066 |   | The device shall operate within a temperature range of -10°C to 50°C to ensure optimal performance and reliability. |   | The IoT device must withstand a wide range of operating temperatures. |  
-R067 |   | The device shall operate within a relative humidity range of 10% to 90% to ensure optimal performance and reliability. |   | The IoT device must withstand a wide range of humidity levels. |  
-R068 |   | The device shall comply with relevant environmental certifications such as RoHS and WEEE to ensure safe and environmentally friendly operation. |   | The IoT device must comply with environmental certifications. |  
-R069 |   | The device shall be flexible enough to support various use cases, such as audio streaming, data transfer, and control of other devices. |   | The IoT device must offer flexible Bluetooth functionality. |  
-R070 |   | The device shall be compact and lightweight to ensure that it can be integrated into the IoT device without adding significant weight or bulk. |   | The IoT device must have a compact and lightweight Bluetooth module. |  
-R071 |   | The device shall be easy to integrate into the IoT device's hardware and software, with support for popular development platforms and programming languages. |   | The IoT device must support easy integration of Bluetooth functionality. |  
-R072 | | The device shall be durable and able to withstand the rigors of regular use, including exposure to dust, moisture, and temperature changes. | | The IoT device must have a robust Bluetooth module. | |
-R073 | | The device shall be able to integrate seamlessly with popular IoT ecosystems, such as Google Home, Amazon Alexa, and Apple HomeKit. | | The IoT device must support compatibility with popular IoT ecosystems. | |
-R074 | | The device shall be backed by comprehensive technical support and documentation, including development kits and sample code, to help developers integrate it into their IoT devices. | | The IoT device must provide technical support and documentation for Bluetooth integration. | |
+R001 |   | The device shall support Bluetooth 5.0 or higher standards to connect to Bluetooth-enabled devices such as smartphones, tablets, and computers. |   | The IoT device must support Bluetooth 5.0 or higher standards. |  
+R002 |   | The device shall support easy pairing with Bluetooth-enabled devices using a mobile app or web interface to enable users to set up and connect the device to their Bluetooth devices. |   | The IoT device must support easy Bluetooth pairing. |  
+R003 |   | The device shall be capable of transmitting and receiving data over Bluetooth to enable remote control and monitoring of the device. |   | The IoT device must support data transmission over Bluetooth. |  
+R004 |   | The device shall support industry-standard security protocols such as AES encryption to ensure secure Bluetooth connectivity. |   | The IoT device must support secure Bluetooth communication. |  
+R005 |   | The device shall support over-the-air firmware updates to ensure that the device software is always up to date and secure. |   | The IoT device must support Bluetooth firmware updates. |  
+R006 |   | The device shall support a Bluetooth range of at least 10 meters in indoor environments to ensure reliable communication with other devices. |   | The IoT device must have a sufficient Bluetooth range. |  
+R007 |   | The device shall support a data transfer rate of at least 1 Mbps for Bluetooth connections to enable fast and reliable data transmission. |   | The IoT device must support a minimum Bluetooth data transfer rate. |  
+R008 |   | The device shall be designed to minimize power consumption during Bluetooth transmission to ensure optimal battery life. |   | The IoT device must optimize power consumption for Bluetooth connections. |  
+R009 |   | The device shall operate within a temperature range of -10°C to 50°C to ensure optimal performance and reliability. |   | The IoT device must withstand a wide range of operating temperatures. |  
+R010 |   | The device shall operate within a relative humidity range of 10% to 90% to ensure optimal performance and reliability. |   | The IoT device must withstand a wide range of humidity levels. |  
+R011 |   | The device shall comply with relevant environmental certifications such as RoHS and WEEE to ensure safe and environmentally friendly operation. |   | The IoT device must comply with environmental certifications. |  
+R012 |   | The device shall be flexible enough to support various use cases, such as audio streaming, data transfer, and control of other devices. |   | The IoT device must offer flexible Bluetooth functionality. |  
+R013 |   | The device shall be compact and lightweight to ensure that it can be integrated into the IoT device without adding significant weight or bulk. |   | The IoT device must have a compact and lightweight Bluetooth module. |  
+R014 |   | The device shall be easy to integrate into the IoT device's hardware and software, with support for popular development platforms and programming languages. |   | The IoT device must support easy integration of Bluetooth functionality. |  
+R015 | | The device shall be durable and able to withstand the rigors of regular use, including exposure to dust, moisture, and temperature changes. | | The IoT device must have a robust Bluetooth module. | |
+R016 | | The device shall be able to integrate seamlessly with popular IoT ecosystems, such as Google Home, Amazon Alexa, and Apple HomeKit. | | The IoT device must support compatibility with popular IoT ecosystems. | |
+R017 | | The device shall be backed by comprehensive technical support and documentation, including development kits and sample code, to help developers integrate it into their IoT devices. | | The IoT device must provide technical support and documentation for Bluetooth integration. | |
 
 # **6 - Resources, and Research**
 
