@@ -1,6 +1,3 @@
-<details>
-<summary>**1 - Description**</summary>
-
 # **1 - Description**
 
 In the context of a motherboard for an IoT (Internet of Things) product, architecture refers to the design and layout of the various hardware components that make up the motherboard. This includes the component selection and physical arrangement of the central processing unit (CPU), memory, input/output (I/O) interfaces, power supply, and other components.
@@ -26,8 +23,6 @@ Architecture requirements and considerations for an IoT product refer to the tec
 6. Interoperability: IoT products may need to integrate with other devices and systems, and the architecture must be designed to support interoperability with different protocols and technologies.
 
 7. Power management: IoT products may run on batteries or other power sources, and the architecture must be designed to optimize power management to maximize battery life.
-
-</details>
 
 # **2 - Goals**
 
