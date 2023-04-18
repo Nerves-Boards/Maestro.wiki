@@ -46,8 +46,7 @@ By carefully considering these architecture requirements and considerations, IoT
 
 # **4 - Requirements**
 
-| **ID**  | **Requirement** | **Reasoning** | **Priority** | **Design Decisions** | **Notes** |
- ID | Requirement | Description
+**ID**  | **Requirement** | **Reasoning** | **Priority** | **Design Decisions** | **Notes**
 -- | -- | -- | -- | -- | --
 R001 | -- | A 32-bit ARM Cortex-A7 processor with a minimum clock speed of 800 MHz is chosen for its balance of processing power, energy efficiency, and cost-effectiveness. This processor enables the Maestro board to handle various IoT applications while maintaining reasonable power consumption. | -- | The Maestro board must have a 32-bit ARM Cortex-A7 processor with a minimum clock speed of 800 MHz. | --
 R002 | -- | The inclusion of at least 256 MB of RAM and 4 GB of eMMC flash storage provides a baseline for memory and storage capacities, ensuring the board can manage data processing, storage, and retrieval requirements for a wide range of IoT applications. | -- | The Maestro board must have at least 256 MB of RAM and 4 GB of eMMC flash storage. | --
