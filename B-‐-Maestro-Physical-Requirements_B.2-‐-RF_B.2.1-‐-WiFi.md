@@ -1,4 +1,4 @@
-**1 - Description**
+# **1 - Description**
 
 The purpose of this feature is to enable wireless connectivity to an IoT device using Wi-Fi technology. The device will be designed to seamlessly connect to a Wi-Fi network and provide users with the ability to remotely control or monitor the device using a mobile device or computer.
 
@@ -31,10 +31,10 @@ Environmental Requirements:
 3. Environmental Certifications: The device shall comply with relevant environmental certifications such as RoHS and WEEE to ensure safe and environmentally friendly operation.
 
 
-**2 - Goals**
+# **2 - Goals**
 This IoT device with Wi-Fi connectivity shall enable users to remotely control and monitor the device using a mobile device or computer, while ensuring fast and reliable data transmission, industry-standard security, and optimal power consumption. The device shall comply with relevant environmental certifications and operate within a wide range of environmental conditions.
 
-**3 - Definitions**
+# **3 - Definitions**
 
 1. IEEE: Institute of Electrical and Electronics Engineers, an organization that develops technical standards for various industries, including Wi-Fi technology.
 
@@ -64,27 +64,33 @@ This IoT device with Wi-Fi connectivity shall enable users to remotely control a
 
 14. WEEE: Waste Electrical and Electronic Equipment, a European Union directive that regulates the disposal of electronic waste to reduce its environmental impact.
 
-**4 - Requirements**
+# **4 - Requirements**
 
-| **Requirement #**  | **Title** | **Story** | **Priority** | **Fit Criteria** | **Notes** |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Excellent Wifi can be achieved regardless of product form factor.  | Content Cell  | Content Cell  | Onboard antenna, as well as alternative co-ax for external antenna  |
+Requirement ID | -- | Description | -- | Requirement Description | -- 
+-- | -- | -- | -- | -- | --
+R001 | -- | Supporting a wide range of RF protocols and standards enables the Maestro board to be versatile and compatible with various IoT applications and communication technologies. | -- | The Maestro board must support a wide range of RF protocols and standards, including but not limited to Zigbee, LoRa, and Sigfox. | --
+R002 | -- | Supporting RF mesh networking allows IoT devices to create scalable and resilient networks with better coverage and reliability. |   | The Maestro board must support RF mesh networking capabilities for improved network coverage, resiliency, and scalability. | --
+R003 | -- | Supporting various RF frequency bands enables the Maestro board to operate in different regions and adapt to various IoT applications and requirements. | -- | The Maestro board must support various RF frequency bands, including sub-GHz and 2.4 GHz, for regional compatibility and application flexibility. | --
+R004 | -- | Providing RF encryption and secure communication ensures data privacy and integrity, preventing unauthorized access to sensitive information. | -- | The Maestro board must support RF encryption and secure communication for enhanced data security and privacy. |  
+R005 | -- | Supporting low-power RF communication modes enables the Maestro board to optimize energy consumption in battery-powered IoT applications. | -- | The Maestro board must support low-power RF communication modes to maximize battery life and energy efficiency in IoT devices. | --
+R006 | -- | Supporting Wi-Fi Direct enables IoT devices to communicate with each other directly, facilitating seamless and efficient data exchange in various IoT applications. | -- | The Maestro board must support Wi-Fi Direct for device-to-device communication without requiring a centralized access point. | --
+R007 | -- | Supporting Wi-Fi roaming ensures seamless connectivity and handover between Wi-Fi networks, enhancing user experience and reliability in IoT applications with mobility requirements. | -- | The Maestro board must support Wi-Fi roaming for seamless handover between Wi-Fi networks. | --
+R008 | -- | Supporting MIMO technology allows the Maestro board to optimize Wi-Fi performance by using multiple antennas to transmit and receive data, improving throughput, range, and reliability. | -- | The Maestro board must support Wi-Fi MIMO (Multiple Input, Multiple Output) technology for improved throughput and range. | --
+R009 | -- | Supporting Wi-Fi beamforming enables the Maestro board to focus Wi-Fi signals towards connected devices, enhancing signal strength, reception, and performance in IoT environments. | -- | The Maestro board must support Wi-Fi beamforming for enhanced signal directionality and reception. | --
+R010 | -- | Supporting Wi-Fi QoS mechanisms allows the Maestro board to prioritize data traffic, ensuring optimal performance and reliability for critical IoT applications and services. | -- | The Maestro board must support Wi-Fi quality of service (QoS) mechanisms for prioritizing data traffic in IoT applications. | --
+R011 | -- | The device shall consume minimal power to maximize battery life and reduce energy consumption. | -- | The Wi-Fi module must support low-power consumption. | --
+R012 | -- | The Wi-Fi module must protect sensitive data transmitted between the device and other connected devices or the internet. | -- | The Wi-Fi module must support secure connection protocols like WPA2 encryption. | --
+R013 | -- | The module should allow for a broader range of connectivity options. | -- | The Wi-Fi module must support dual-band (2.4 GHz and 5 GHz) frequency bands. | --
+R014 | -- | The module should enable seamless integration with existing IoT ecosystems. | -- | The Wi-Fi module must be compatible with popular IoT platforms, such as AWS IoT or Microsoft Azure. | --
+R015 | -- | The Wi-Fi module should maintain a stable and reliable connection even in noisy or crowded wireless environments. | -- | The Wi-Fi module must support robust connectivity. | --
+R016 | -- | The Wi-Fi module should provide low latency for real-time communication between the device and other connected devices, cloud services, or users. | -- | The Wi-Fi module must support low latency. | --
+R017 | -- | The module should be compact and lightweight, with a small footprint to enable integration into a wide range of IoT devices. | -- | The Wi-Fi module must have a small form factor. | --
+R018 | -- | The module should have an easy-to-use software development kit (SDK) or application programming interface (API) to facilitate integration with other devices and services. | -- | The Wi-Fi module must support easy integration with an SDK or API. | --
+R019 | -- | The module should receive regular firmware updates to ensure that the Wi-Fi module remains up-to-date and secure. | -- | The Wi-Fi module must support firmware updates. | --
+R020 | -- | The Wi-Fi module should support multiple devices simultaneously, enabling seamless communication between different IoT devices on the same network. | -- | The Wi-Fi module must support multiple devices simultaneously. | --
+R021 | -- | The module should be able to connect to cloud-based services and APIs to enable remote monitoring and control of the device's operations. | -- | The Wi-Fi module must support cloud connectivity. | --
+R022 | -- | The module should be cost-effective and competitively priced to enable widespread adoption in a range of IoT devices. | -- | The Wi-Fi module must be low cost. | --
 
-Low-power consumption: The WiFi module should consume minimal power to maximize battery life and reduce the device's energy consumption.
-Secure connection: The WiFi module must support secure connection protocols like WPA2 encryption, to protect sensitive data transmitted between the device and other connected devices or the internet.
-Dual-band support: The module should support both the 2.4 GHz and 5 GHz frequency bands to allow for a broader range of connectivity options.
-Compatibility with popular IoT platforms: The module should be compatible with popular IoT platforms, such as AWS IoT or Microsoft Azure, to enable seamless integration with existing IoT ecosystems.
-Robust connectivity: The WiFi module should be capable of maintaining a stable and reliable connection even in noisy or crowded wireless environments, such as a smart home or office.
-Low latency: The WiFi module should provide low latency for real-time communication between the device and other connected devices, cloud services, or users.
-Small form factor: The module should be compact and lightweight, with a small footprint to enable integration into a wide range of IoT devices.
-Easy integration: The module should have an easy-to-use software development kit (SDK) or application programming interface (API) to facilitate integration with other devices and services.
-Firmware updates: The module should receive regular firmware updates to ensure that the WiFi module remains up-to-date and secure.
-Support for multiple devices: The WiFi module should support multiple devices simultaneously, enabling seamless communication between different IoT devices on the same network.
-Cloud connectivity: The module should be able to connect to cloud-based services and APIs to enable remote monitoring and control of the device's operations.
-Low cost: The module should be cost-effective and competitively priced to enable widespread adoption in a range of IoT devices.
+# **5 - Resources, and Research**
 
-**5 - Design Decisions**
-
-**6 - Resources, and Research**
-
-**7 - Out of Scope**
+# **6 - Out of Scope**
