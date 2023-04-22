@@ -1,4 +1,4 @@
-**1 - Description**
+# **1 - Description**
 
 When designing an IoT product motherboard, communication between devices is a critical consideration. The motherboard should be designed to enable efficient and reliable communication between all devices in the system. Here are some important factors to consider:
 
@@ -40,11 +40,11 @@ In addition to communication between devices, it's also important to consider th
 
 9. Cloud connectivity: Cloud connectivity can be used to enable remote communication with the device, allowing users to access and control the device from anywhere with an internet connection.
 
-**2 - Goals**
+# **2 - Goals**
 
 Overall, designing an IoT product motherboard that enables efficient and reliable communication between devices, and efficient communication with the device itself, requires careful consideration of communication protocols, data transfer rates, power consumption, interference, security, compatibility, software development, latency, scalability, physical connectors, wireless connectivity, debugging interfaces, serial communication, bootloader, web interface, mobile app, APIs, and cloud connectivity. By addressing these factors, designers can ensure that their IoT product provides optimal communication capabilities for its intended use case.
 
-**3 - Definitions**
+# **3 - Definitions**
 
 1. IoT: Internet of Things. A network of physical devices, vehicles, home appliances, and other items embedded with electronics, software, sensors, and connectivity, which enables these objects to connect and exchange data.
 
@@ -86,14 +86,29 @@ Overall, designing an IoT product motherboard that enables efficient and reliabl
 
 20. Cloud connectivity: The ability to connect to a cloud-based service, enabling remote communication and access to a device from anywhere with an internet connection.
 
-**4 - Requirements**
+# **4 - Requirements**
 
-| **Requirement #**  | **Title** | **Story** | **Priority** | **Fit Criteria** | **Notes** |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+ID | Requirement | Reasoning | Priority | Design Decisions | Notes
+-- | -- | -- | -- | -- | --
+R001 | Communication Protocols | The IoT device should support appropriate communication protocols for its intended use, such as Wi-Fi, Bluetooth, or Zigbee. | Must Have | The design shall include support for the necessary communication protocols as specified in the product requirements or user documentation. |  
+R002 | Network Configuration | The IoT device should allow for easy network configuration and setup, enabling the device to connect to different networks. | Must Have | The design shall include a user-friendly method for network configuration and setup. |  
+R003 | Communication Range | The IoT device should have an adequate communication range to ensure reliable data transmission within its intended environment. | Must Have | The design shall consider the communication range based on the device's intended use and environment. |  
+R004 | Communication Security | The IoT device should implement appropriate security measures to protect data transmission and prevent unauthorized access. | Must Have | The design shall include encryption, authentication, and other security measures to ensure secure communication. |  
+R005 | Inter-device Compatibility | The IoT device should be compatible with other devices within the same ecosystem, enabling seamless communication and data exchange. | Should Have | The design shall ensure compatibility with other devices within the same ecosystem or product family. |  
+R006 | Communication Failover Mechanisms | The IoT device should implement failover mechanisms to maintain communication in case of network disruptions or failures. | Should Have | The design shall include failover mechanisms to ensure continuous communication, even during network disruptions or failures. |  
+R007 | Communication Data Rate | The IoT device should support an appropriate data rate for its intended use, ensuring efficient data transmission. | Should Have | The design shall consider the required data rate based on the device's intended use and data transmission needs. |  
+R008 | Communication Power Requirements | The IoT device should be designed to work within the power constraints of its communication interfaces, ensuring efficient operation. | Must Have | The design shall consider the power requirements of the communication interfaces and optimize for energy efficiency.
+R009 | Electromagnetic Interference | The IoT device should minimize electromagnetic interference to avoid disrupting communication between devices. | Must Have | The design shall consider EMI shielding and proper component placement to reduce electromagnetic interference. |  
+R010 | Debugging Interfaces | The IoT device should provide debugging interfaces, such as JTAG or SWD, for firmware programming and low-level diagnostics. | Must Have | The design shall incorporate debugging interfaces suitable for the device's intended use and development needs. |  
+R011 | Serial Communication Interfaces | The IoT device should support serial communication interfaces like UART, SPI, or I2C for data exchange with other devices. | Must Have | The design shall include support for the required serial communication interfaces based on the product's needs. |  
+R012 | Bootloader | The IoT device should include a bootloader to allow for firmware updates or loading a new operating system. | Must Have | The design shall incorporate a suitable bootloader for the device's firmware and operating system management. |  
+R013 | Web Interface | The IoT device should offer a web interface for users to access and configure the device using a web browser. | Should Have | The design shall include a web interface, if applicable, based on the device's intended use and user interaction needs. |  
+R014 | Mobile App Compatibility | The IoT device should be compatible with mobile apps for monitoring and controlling the device using smartphones or tablets. | Should Have | The design shall ensure compatibility with mobile apps for the device's intended use and user interaction needs. |  
+R015 | API Availability | The IoT device should provide APIs for third-party developers to create applications that interact with the device. | Should Have | The design shall include APIs for developers to create applications that interface with the device. |  
+R016 | Cloud Connectivity | The IoT device should support cloud connectivity to enable remote communication and control from anywhere with an internet connection. | Should Have | The design shall include cloud connectivity support, if applicable, based on the device's intended use and remote access needs. |  
+R017 | Latency Management | The IoT device should minimize latency in communication protocols to ensure timely data transmission. | Should Have | The design shall consider latency management in the chosen communication protocols to provide efficient data transmission. |  
+R018 | Scalability | The IoT device should be designed to support scalability, allowing for the connection of an increasing number of devices. | Should Have | The design shall ensure scalability in the communication architecture to accommodate future growth.
 
-**5 - Design Decisions**
+# **5 - Resources, and Research**
 
-**6 - Resources, and Research**
-
-**7 - Out of Scope**
+# **6 - Out of Scope**
