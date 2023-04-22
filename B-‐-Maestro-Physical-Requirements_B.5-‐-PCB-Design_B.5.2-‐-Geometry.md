@@ -54,6 +54,8 @@ These requirements emphasize the modularity, adaptability, and flexibility of th
 
 # **4 - Requirements**
 
+ID | Requirement | Reasoning | Priority | Design Decisions | Notes
+-- | -- | -- | -- | -- | --
 R001 | Size and Shape | The PCBA should be designed to fit within the physical dimensions of the device while accommodating all required components. | Essential | The dimensions of the enclosure and the required components shall be considered when determining the size and shape of the PCBA. |  
 R002 | Layer Stack-up | The layer stack-up should ensure optimal performance and signal integrity while minimizing crosstalk, EMI/RFI, and other issues. | Essential | The designer shall consider factors such as impedance, trace width, and trace spacing when determining the appropriate layer stack-up. |  
 R003 | Traces and Spacing | The width and spacing of the traces on the PCBA should be optimized to minimize impedance, signal loss, and crosstalk. | Essential | The design should adhere to industry-standard minimum trace widths and spacing while considering the specific requirements of the device. |  
