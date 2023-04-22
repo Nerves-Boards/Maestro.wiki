@@ -1,4 +1,4 @@
-**1 - Description**
+# **1 - Description**
 
 Hardware and software security are critical requirements and considerations for an IoT product motherboard, given the increasing risks of cyber-attacks and data breaches. Here are some key hardware and software security requirements and considerations for an IoT product motherboard:
 
@@ -28,11 +28,11 @@ Software Security:
 
 5. User authentication and authorization: The device should implement strong user authentication and authorization mechanisms to prevent unauthorized access and ensure that only authorized users can access the device's functionality and data.
 
-**2 - Goals**
+# **2 - Goals**
 
 Hardware and software security are essential requirements and considerations for an IoT product motherboard. By addressing these requirements, designers can ensure that the device is secure and resilient against potential cyber threats, protecting both the device itself and the data it collects and transmits.
 
-**3 - Definitions**
+# **3 - Definitions**
 
 1. IoT - Internet of Things: The interconnected network of physical devices, vehicles, buildings, and other objects that are embedded with sensors, software, and network connectivity, allowing them to collect and exchange data.
 
@@ -70,14 +70,22 @@ Hardware and software security are essential requirements and considerations for
 
 18. Authorization - The process of granting or denying access to a system or resource based on the user or device's identity and permissions.
 
-**4 - Requirements**
+# **4 - Requirements**
 
-| **Requirement #**  | **Title** | **Story** | **Priority** | **Fit Criteria** | **Notes** |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+ID | Requirement | Reasoning | Priority | Design Decisions | Notes
+-- | -- | -- | -- | -- | --
+R001 | Secure Boot | The IoT device should implement secure boot to prevent unauthorized firmware execution. | Essential | The designer shall choose a microcontroller with secure boot capabilities, ensuring that only authorized firmware is executed on startup. |  
+R002 | Data Encryption | Data transmitted between the IoT device and other devices or services should be encrypted to protect sensitive information. | Essential | The designer shall implement data encryption protocols, such as AES or TLS, for secure communication between the IoT device and other devices or services. |  
+R003 | Authentication and Authorization | The IoT device should implement authentication and authorization mechanisms to control access to the device and its data. | Essential | The designer shall integrate authentication and authorization protocols, such as OAuth 2.0 or other suitable methods, to ensure secure access control. |  
+R004 | Firmware Update Security | Firmware updates should be securely transmitted and authenticated to prevent unauthorized modifications. | Essential | The designer shall implement secure firmware update mechanisms, such as digital signatures and encrypted communication channels for firmware updates. |  
+R005 | Tamper Detection and Protection | The IoT device should include tamper detection and protection mechanisms to prevent unauthorized physical access. | Essential | The designer shall incorporate tamper detection sensors and hardware-level protection measures to alert and respond to physical tampering attempts. |  
+R006 | Secure Storage | Sensitive data stored on the IoT device should be protected using secure storage techniques. | Essential | The designer shall use secure storage techniques, such as hardware-based encryption or secure elements, to protect sensitive data stored on the IoT device. |  
+R007 | Network Security and Isolation | The IoT device should be designed with network security and isolation mechanisms to minimize exposure to external threats. | Essential | The designer shall implement network security measures, such as firewalls or virtual LANs (VLANs), to isolate the IoT device from potential network threats.
+R008 | Secure Firmware Design | The firmware should be designed with security in mind to prevent unauthorized access and modification. | Essential | The designer shall implement code signing, verification, and other secure firmware design practices to ensure the firmware's integrity. |  
+R009 | Regular Security Updates and Patches | The IoT device should receive regular security updates and patches to address vulnerabilities and protect against threats. | Essential | The designer shall develop a secure update mechanism to deliver security updates and patches to the IoT device in a timely manner. |  
+R010 | User Authentication and Authorization | The IoT device should implement strong user authentication and authorization mechanisms. | Essential | The designer shall incorporate strong user authentication and authorization methods, such as multi-factor authentication (MFA), to secure access to the device. |  
+R011 | Physical Security | The IoT device should have physical security measures in place to prevent unauthorized access or tampering. | Essential | The designer shall design the device with tamper-evident seals, secure enclosures, and locks to ensure the physical security of the IoT device.
 
-**5 - Design Decisions**
+# **5 - Resources, and Research**
 
-**6 - Resources, and Research**
-
-**7 - Out of Scope**
+# **6 - Out of Scope**
