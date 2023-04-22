@@ -1,4 +1,4 @@
-**1 - Description**
+# **1 - Description**
 
 Manufacturing requirements and considerations for an IoT product include:
 
@@ -18,12 +18,13 @@ Manufacturing requirements and considerations for an IoT product include:
 
 8. Sustainability: Manufacturing processes should be designed with sustainability in mind, including the use of environmentally friendly materials and energy-efficient manufacturing processes.
 
-
-**2 - Goals**
+# **2 - Goals**
 
 Successful manufacturing of an IoT product requires careful planning, attention to detail, and collaboration between design, engineering, and manufacturing teams.
 
-**3 - Definitions**
+By addressing these additional manufacturing requirements and considerations, designers can ensure that the IoT device is produced with optimal cost, quality, and efficiency while meeting regulatory, sustainability, and intellectual property protection goals.
+
+# **3 - Definitions**
 
 1. Design for Manufacturing (DFM): The process of designing a product in a way that considers the ease of manufacturing and assembly.
 
@@ -41,14 +42,23 @@ Successful manufacturing of an IoT product requires careful planning, attention 
 
 8. Sustainability: The practice of designing and manufacturing products in a way that minimizes negative impacts on the environment and promotes long-term environmental sustainability.
 
-**4 - Requirements**
+# **4 - Requirements**
 
-| **Requirement #**  | **Title** | **Story** | **Priority** | **Fit Criteria** | **Notes** |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+ID | Requirement | Reasoning | Priority | Design Decisions | Notes
+-- | -- | -- | -- | -- | --
+R001 | Design for Manufacturability (DFM) | The PCB design should be optimized for ease of manufacturing to reduce cost and improve yield. | Essential | The designer shall consider design rules for manufacturing processes, such as trace widths, spacing, and pad sizes, to optimize manufacturing. |  
+R002 | Component Selection and Availability | The IoT device should use readily available and cost-effective components. | Essential | The designer shall select components based on their availability, cost, and performance to ensure ease of sourcing and assembly. |  
+R003 | Manufacturing Process Compatibility | The PCB design should be compatible with standard manufacturing processes. | Essential | The designer shall ensure that the PCB design adheres to standard manufacturing guidelines and is compatible with standard manufacturing processes. |  
+R004 | Panelization and Optimization | The PCB design should be optimized for panelization to reduce manufacturing costs. | Essential | The designer shall optimize the PCB layout for panelization to maximize the number of PCBs per panel and minimize material waste. |  
+R005 | Testing and Inspection | The IoT device should be designed to facilitate testing and inspection during the manufacturing process. | Essential | The designer shall include test points, debug headers, and other testing and inspection features in the design to enable easy verification of the device functionality. |  
+R006 | Quality Assurance and Control | The IoT device should be manufactured with appropriate quality assurance and control measures in place. | Essential | The designer shall work with the manufacturer to establish quality assurance and control processes to ensure the device's reliability and consistency. |  
+R007 | Assembly and Integration | The IoT device should be designed to facilitate easy assembly and integration of components. | Essential | The designer shall consider component placement, connectors, and assembly processes to enable efficient assembly and integration of the IoT device.
+R008 | Intellectual Property Protection | The IoT device should be manufactured with measures to protect intellectual property rights. | Important | The designer and manufacturer shall collaborate to implement security measures to prevent unauthorized access to sensitive information and protect against IP theft. |  
+R009 | Sustainability and Environmental Considerations | The manufacturing process should consider sustainability and environmental impact. | Important | The designer shall consider the use of environmentally friendly materials, recycling, and energy-efficient manufacturing processes. |  
+R010 | Regulatory Compliance | The IoT device should be manufactured in compliance with relevant regulatory requirements. | Essential | The designer and manufacturer shall ensure that the IoT device complies with applicable safety standards, EMI regulations, and environmental regulations. |  
+R011 | Supply Chain Management | The IoT device should be manufactured with a reliable and efficient supply chain. | Essential | The designer and manufacturer shall collaborate to establish a supply chain strategy that ensures component availability and reliability. |  
+R012 | Manufacturing Scalability | The manufacturing process should be scalable to accommodate potential changes in demand. | Important | The designer and manufacturer shall consider scalability in the manufacturing process to allow for adjustments to production capacity or outsourcing as needed.
 
-**5 - Design Decisions**
+# **5 - Resources, and Research**
 
-**6 - Resources, and Research**
-
-**7 - Out of Scope**
+# **6 - Out of Scope**
