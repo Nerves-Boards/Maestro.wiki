@@ -1,4 +1,4 @@
-**1 - Description**
+# **1 - Description**
 
 Regulatory compliance and certification requirements and considerations for an IoT product include:
 
@@ -16,11 +16,15 @@ Regulatory compliance and certification requirements and considerations for an I
 
 7. Certification bodies: Manufacturers may need to work with certification bodies such as Underwriters Laboratories (UL) or the International Organization for Standardization (ISO) to obtain certifications and demonstrate compliance with regulatory requirements.
 
-**2 - Goals**
+# **2 - Goals**
 
 Ensuring regulatory compliance and obtaining necessary certifications is critical for IoT products to be legally sold and used in various markets. Compliance requirements can vary depending on the product, market, and regulatory agency, so it is important to research and understand the specific requirements for each product.
 
-**3 - Definitions**
+By addressing these regulatory compliance and certification requirements, designers can ensure that the IoT device meets the necessary safety, environmental, and data privacy standards and can be legally marketed and sold in its target markets.
+
+By addressing these additional regulatory compliance and certification requirements, designers can further ensure that the IoT device meets the necessary safety, environmental, and data privacy standards and can be legally marketed and sold in its target markets.
+
+# **3 - Definitions**
 
 1. FCC: Federal Communications Commission is a US government agency that regulates communication technologies.
 
@@ -46,14 +50,21 @@ Ensuring regulatory compliance and obtaining necessary certifications is critica
 
 12. Certification bodies: Organizations that test and certify products for compliance with regulatory and industry standards. Examples include UL and ISO.
 
-**4 - Requirements**
+# **4 - Requirements**
 
-| **Requirement #**  | **Title** | **Story** | **Priority** | **Fit Criteria** | **Notes** |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+ID | Requirement | Reasoning | Priority | Design Decisions | Notes
+-- | -- | -- | -- | -- | --
+420 | FCC Compliance | The IoT device must comply with FCC regulations, which govern the use of radiofrequency devices in the United States. | Essential | The designer shall ensure that the device meets the appropriate FCC standards, such as Part 15 for unlicensed devices, and obtain the necessary certifications. |  
+430 | CE Marking | The IoT device must comply with relevant European Union (EU) directives and regulations to obtain CE marking, which indicates conformity with EU requirements. | Essential | The designer shall ensure that the device meets the applicable EU directives and regulations, such as the EMC Directive, Low Voltage Directive, and Radio Equipment Directive, and obtain the necessary certifications. |  
+440 | RoHS Compliance | The IoT device must comply with the Restriction of Hazardous Substances (RoHS) Directive, which restricts the use of specific hazardous materials in the manufacturing of electronic and electrical equipment. | Essential | The designer shall ensure that the device and its components do not contain restricted materials in concentrations exceeding the RoHS limits and obtain the necessary certifications. |  
+450 | WEEE Compliance | The IoT device must comply with the Waste Electrical and Electronic Equipment (WEEE) Directive, which sets collection, recycling, and recovery targets for electrical and electronic equipment in the EU. | Essential | The designer shall ensure that the device is designed and labeled in accordance with WEEE requirements, and establish processes for the appropriate disposal and recycling of the product. |  
+460 | UL Certification | The IoT device may require UL certification, indicating compliance with specific safety standards set by Underwriters Laboratories, depending on the device's target market and application. | Optional | The designer shall evaluate the need for UL certification based on the device's target market and application and, if necessary, ensure the device meets the applicable UL standards and obtain the necessary certifications. |  
+470 | Data Privacy Regulations Compliance | The IoT device must comply with relevant data privacy regulations, such as the General Data Protection Regulation (GDPR) in the EU or the California Consumer Privacy Act (CCPA) in the United States. | Essential | The designer shall ensure that the device's data collection, storage, and processing practices are compliant with the applicable data privacy regulations and obtain the necessary certifications or approvals. |  
+480 | Wireless Communication Standards Compliance | The IoT device must comply with relevant wireless communication standards, such as Bluetooth, Wi-Fi, or LoRaWAN, depending on the device's communication method. | Essential | The designer shall ensure that the device complies with the appropriate wireless communication standards and protocols, including obtaining relevant certifications, such as Bluetooth SIG or Wi-Fi Alliance certification if applicable.
+490 | International Certifications | Compliance with international certifications and standards, such as those set by the International Electrotechnical Commission (IEC), may be necessary for global market access. | Optional | The designer shall research and identify applicable international certifications and standards for the target markets and ensure that the device complies with those requirements. |  
+500 | Product Liability and Safety | Ensuring the IoT device is safe and free from defects that could harm users is critical for product liability and user trust. | Essential | The designer shall conduct thorough product testing, implement quality control measures, and provide proper documentation and instructions for use to minimize the risk of product liability. |  
+510 | Collaboration with Certification Bodies | Collaboration with certification bodies may be necessary to obtain certifications and demonstrate compliance with regulatory requirements. | Optional | The designer shall identify relevant certification bodies, such as UL or ISO, and work closely with them to ensure the device meets the required standards and obtain the necessary certifications.
 
-**5 - Design Decisions**
+# **5 - Resources, and Research**
 
-**6 - Resources, and Research**
-
-**7 - Out of Scope**
+# **6 - Out of Scope**
